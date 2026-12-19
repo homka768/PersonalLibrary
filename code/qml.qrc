@@ -1,0 +1,17 @@
+<RCC>
+    <qresource prefix="/">
+        <file>qml/main.qml</file>
+        <file>qml/components/StyledButton.qml</file>
+        <file>qml/components/StyledTextField.qml</file>
+        <file>qml/components/StyledComboBox.qml</file>
+        <file>qml/components/BookCard.qml</file>
+        <file>qml/pages/CatalogPage.qml</file>
+        <file>qml/pages/CollectionsPage.qml</file>
+        <file>qml/pages/ImportExportPage.qml</file>
+        <file>qml/dialogs/BookDialog.qml</file>
+        <file>qml/dialogs/DeleteConfirmDialog.qml</file>
+        <file>qml/dialogs/CreateSubfolderDialog.qml</file>
+        <file>qml/dialogs/MoveBookDialog.qml</file>
+        <file>qml/dialogs/ErrorDialog.qml</file>
+    </qresource>
+</RCC>
